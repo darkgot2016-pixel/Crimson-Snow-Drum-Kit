@@ -10,6 +10,30 @@
           "cover_url": ""
         }
       ]
+    },
+    {
+      "name": "Samples",
+      "items": []
+    },
+    {
+      "name": "Plugins",
+      "items": []
+    },
+    {
+      "name": "FLP Projects",
+      "items": []
+    },
+    {
+      "name": "Обучение",
+      "items": [
+        {
+          "name": "СВЕДЕНИЕ как у TEWIQ | MADKID",
+          "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "cover_url": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
+          "author": "VIRTAL",
+          "genre": "сведение"
+        }
+      ]
     }
   ]
-}ы
+}
