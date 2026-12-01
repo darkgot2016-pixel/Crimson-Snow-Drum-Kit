@@ -1,74 +1,138 @@
 {
+  "version": 1,
   "sections": [
     {
+      "name": "Drum Kits",
       "items": [
         {
-          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/99.png",
-          "genre": "Trap",
           "name": "Crimson Snow Drum Kit",
-          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/@PRODBYLJS.VACCINE.UK.DRILL.DRUM.KIT.zip"
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/@PRODBYLJS.VACCINE.UK.DRILL.DRUM.KIT.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/99.png",
+          "genre": "Trap"
         },
         {
-          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Eautre-7-ondes.png",
-          "genre": "Trap",
           "name": "Darkness Trap Drum Kit",
-          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Darkness.Trap.Drum.Kit.zip"
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Darkness.Trap.Drum.Kit.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Eautre-7-ondes.png",
+          "genre": "Trap"
         },
         {
-          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/i.3.png",
-          "genre": "Trap",
           "name": "Shadow Realm Drum Kit",
-          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Shadow.Realm.Drum.Kit.zip"
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Shadow.Realm.Drum.Kit.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/i.3.png",
+          "genre": "Trap"
         },
         {
+          "name": "Marble Sorrow Drum Archive Drum Kit",
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Marble.Sorrow.Drum.Archive.1.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/1.png",
+          "genre": "Trap"
+        },
+        {
+          "name": "Black Tear Dark Trap Drum Kit",
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Black.Tear.Dark.Trap.2.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/2.png",
+          "genre": "Trap"
+        },
+        {
+          "name": "Broken Reality Drum Kit",
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Broken.Reality.Drum.kit.3.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/3.png",
+          "genre": "Trap"
+        },
+        {
+          "name": "Static Noise Drum Kit",
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Static.Noise.Drum.kit.4.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/4.png",
+          "genre": "Trap"
+        },
+        {
+          "name": "Sacred Wounds Dark Trap Drum Kit",
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Sacred.Wounds.Dark.Trap.5.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/5.png",
+          "genre": "Trap"
+        },
+        {
+          "name": "Solitude Atlanta Trap Drum Kit",
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Solitude.Atlanta.Trap.7.zip",
           "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/7.png",
-          "genre": "",
-          "name": "тест",
-          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Marble.Sorrow.Drum.Archive.1.rar"
-        }
-      ],
-      "name": "Drum Kits"
-    },
-    {
-      "items": [
-        {
-          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/cover_plugin_boomblender.png",
-          "installer_exe": "",
-          "name": "Quagliardi Pro Audio - BoomBlender Pro",
-          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Quagliardi.Pro.Audio.-.BoomBlender.Pro.zip"
+          "genre": "Trap"
         },
         {
-          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/plugin_cover.png",
-          "installer_exe": "Redline Reverb Setup.exe",
+          "name": "The Ascension Multi Genre Drum Kit",
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/The.Ascension.Multi.Genre.8.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/8.png",
+          "genre": "Multi Genre"
+        },
+        {
+          "name": "Dark Divinity Hardwave Drum Kit",
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Dark.Divinity.Hardwave.10.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/10.png",
+          "genre": "Hardwave"
+        },
+        {
+          "name": "Synthpop Post Punk Drum Kit",
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Synthpop.Post.Punk.Drum.Kit.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/33.png",
+          "genre": "Synthpop"
+        }
+      ]
+    },
+    {
+      "name": "Samples",
+      "items": []
+    },
+    {
+      "name": "Plugins",
+      "items": [
+        {
+          "name": "Quagliardi Pro Audio - BoomBlender Pro",
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Quagliardi.Pro.Audio.-.BoomBlender.Pro.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/cover_plugin_boomblender.png",
+          "installer_exe": ""
+        },
+        {
           "name": "112dB - Redline Reverb",
-          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Redline.Reverb.zip"
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Redline.Reverb.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/plugin_cover.png",
+          "installer_exe": "Redline Reverb Setup.exe"
+        },
+        {
+          "name": "FabFilter - Pro-Q 3",
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Pro-Q3.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/plugin_cover2.png",
+          "installer_exe": "Pro-Q3 Setup.exe"
+        },
+        {
+          "name": "Xfer Records - Serum",
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Serum.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/plugin_cover3.png",
+          "installer_exe": "Serum Setup.exe"
         }
-      ],
-      "name": "Plugins"
+      ]
     },
     {
+      "name": "FLP Projects",
       "items": [
         {
-          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/images.png",
-          "flp_file": "default.flp",
           "name": "Тестовый проект",
-          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/default.zip"
+          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/default.zip",
+          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/images.png",
+          "flp_file": "default.flp"
         }
-      ],
-      "name": "FLP Projects"
+      ]
     },
     {
+      "name": "Обучение",
       "items": [
         {
-          "author": "VIRTAL",
-          "cover_url": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
-          "genre": "сведение",
           "name": "СВЕДЕНИЕ как у TEWIQ",
-          "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+          "video_url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+          "cover_url": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
+          "author": "VIRTAL",
+          "genre": "сведение"
         }
-      ],
-      "name": "Обучение"
+      ]
     }
-  ],
-  "version": 1.0
+  ]
 }
