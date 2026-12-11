@@ -100,12 +100,6 @@
           "installer_exe": "Pro-Q3 Setup.exe",
           "name": "FabFilter - Pro-Q 3",
           "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Pro-Q3.zip"
-        },
-        {
-          "cover_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/plugin_cover3.png",
-          "installer_exe": "Serum Setup.exe",
-          "name": "Xfer Records - Serum",
-          "zip_url": "https://github.com/darkgot2016-pixel/Crimson-Snow-Drum-Kit/releases/download/v1.0.0/Serum.zip"
         }
       ],
       "name": "Plugins"
